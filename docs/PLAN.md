@@ -686,6 +686,33 @@ they asked for a waving "available for promotion" banner in the crowd, and for t
   watched, the run-out styles in both verdicts, and the reactions.
 - **Not checked:** nothing has run on a phone yet (none connected).
 
+### On GitHub, with an APK build started from the browser (22 December 2026)
+
+The user asked for everything to go to their repo, https://github.com/Mhz963/Third-Umpire-Cricket-App (public), for
+the APK to be made once it was pushed, and for a trigger in the browser.
+- The project is now a git repository (branch `main`). The first commit holds 1,073 files, 603 MB, the largest 28 MB,
+  so no large-file storage is needed. Commits use the account's name and its GitHub no-reply address.
+- Left out (`.gitignore`), and still on this PC:
+  - dependencies and build output
+  - the voice model (Kokoro-82M, 354 MB: over GitHub's 100 MB file limit, and unused)
+  - the signing key, `apps/android/demo-debug.keystore`
+  - `docs/reference/`: pictures collected from elsewhere (broadcast frames, other games' renders), not ours to publish
+- **The trigger:** `.github/workflows/build-apk.yml`, "Build APK". In the browser: Actions, Build APK, **Run
+  workflow**. It also runs by itself on a push that changes the game or the app.
+  - It builds on Ubuntu with Node 24, JDK 17 and the SDK's build-tools 35 and android-34, using the same
+    `tools/android/build_apk.sh`. The script now runs on Linux too: the tools' `.exe` and `.bat` names only on
+    Windows, and `python` or `python3`.
+  - The APK goes to the release `demo-apk`, replaced at each build, so its link stays the same:
+    https://github.com/Mhz963/Third-Umpire-Cricket-App/releases/download/demo-apk/third-umpire-demo.apk. Each run
+    also keeps it as an artifact for 30 days.
+  - Signing: with the repository secret `DEMO_KEYSTORE_B64` (the key file in base64), GitHub signs with the demo key,
+    and a build installs over earlier ones. Without it, each build makes a key of its own, so an earlier install has
+    to be removed first.
+- The README now covers getting the APK, building it, what's where, and what's left out.
+- The APK was also built here with the banner (`apps/android/build/third-umpire-demo.apk`, 29.2 MB, the demo key).
+- The first build ran by itself on the push and passed in about 3½ minutes (run 1). The release `demo-apk` holds
+  `third-umpire-demo.apk`, 29.2 MB, signed with a key made for that build, since the secret isn't set yet.
+
 ## Downloads (each needs the user's approval)
 
 Everything goes onto **D:**, because C: has about 1.6 GB free. Blender runs in portable mode, so its settings, add-ons and the MakeHuman assets stay inside `D:\Tools\blender-4.5.18`.
