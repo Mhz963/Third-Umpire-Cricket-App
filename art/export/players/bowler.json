@@ -1,0 +1,29 @@
+{
+ "fps": 30,
+ "clips": {
+  "bowl": {
+   "duration": 4.0,
+   "takeoff": 1.6,
+   "bfc": 1.9300000000000002,
+   "ffc": 2.0500000000000003,
+   "release": 2.12,
+   "release_pos": [
+    0.2834,
+    -0.2961,
+    1.9649
+   ],
+   "approach_speed": 6.6
+  },
+  "appeal": {
+   "duration": 2.3,
+   "branch": 2.73,
+   "up": 0.56,
+   "down": 2.05
+  },
+  "kick": {
+   "duration": 2.6,
+   "from": "appeal"
+  }
+ },
+ "frame": "armature space: forward -Y, left +X; front ankle lands at y=0"
+}

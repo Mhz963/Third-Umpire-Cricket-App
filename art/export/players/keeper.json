@@ -1,0 +1,50 @@
+{
+ "fps": 30,
+ "clips": {
+  "crouch": {
+   "loop": true
+  },
+  "keep": {
+   "rise": 0.25,
+   "take": 1.05,
+   "take_point": [
+    -0.04,
+    -0.47,
+    0.52
+   ]
+  },
+  "keep_hi": {
+   "rise": 0.25,
+   "take": 1.05,
+   "take_point": [
+    -0.04,
+    -0.42,
+    0.86
+   ]
+  },
+  "stump": {
+   "take": 0.95,
+   "take_point": [
+    -0.14,
+    -0.4,
+    0.52
+   ],
+   "hit": 1.12,
+   "bails": [
+    0.0,
+    -0.76,
+    0.699
+   ]
+  },
+  "appeal": {
+   "duration": 2.1,
+   "up": 0.34,
+   "down": 1.35
+  },
+  "angry": {
+   "duration": 3.0,
+   "from": "appeal"
+  }
+ },
+ "frame": "armature space: faces -Y"
+}

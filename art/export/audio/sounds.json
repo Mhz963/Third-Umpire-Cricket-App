@@ -1,0 +1,84 @@
+{
+ "clips": {
+  "bed_calm": {
+   "file": "bed_calm.mp3",
+   "kind": "bed",
+   "secs": 28.0
+  },
+  "bed_busy": {
+   "file": "bed_busy.mp3",
+   "kind": "bed",
+   "secs": 16.0
+  },
+  "swell_a": {
+   "file": "swell_a.mp3",
+   "kind": "swell",
+   "secs": 8.5
+  },
+  "swell_b": {
+   "file": "swell_b.mp3",
+   "kind": "swell",
+   "secs": 9.5
+  },
+  "swell_c": {
+   "file": "swell_c.mp3",
+   "kind": "swell",
+   "secs": 8.5
+  },
+  "swell_d": {
+   "file": "swell_d.mp3",
+   "kind": "swell",
+   "secs": 7.0
+  },
+  "roar_a": {
+   "file": "roar_a.mp3",
+   "kind": "roar",
+   "secs": 11.1
+  },
+  "roar_b": {
+   "file": "roar_b.mp3",
+   "kind": "roar",
+   "secs": 12.0
+  },
+  "roar_c": {
+   "file": "roar_c.mp3",
+   "kind": "roar",
+   "secs": 8.9
+  },
+  "ooh_0": {
+   "file": "ooh_0.mp3",
+   "kind": "ooh",
+   "secs": 1.95
+  },
+  "groan_0": {
+   "file": "groan_0.mp3",
+   "kind": "groan",
+   "secs": 2.999
+  },
+  "boo_0": {
+   "file": "boo_0.mp3",
+   "kind": "boo",
+   "secs": 3.5
+  },
+  "cheer_0": {
+   "file": "cheer_0.mp3",
+   "kind": "cheer",
+   "secs": 4.0
+  },
+  "edge_0": {
+   "file": "edge_0.mp3",
+   "kind": "edge",
+   "secs": 0.5
+  },
+  "pad_0": {
+   "file": "pad_0.mp3",
+   "kind": "pad",
+   "secs": 0.35
+  },
+  "stumps_0": {
+   "file": "stumps_0.mp3",
+   "kind": "stumps",
+   "secs": 0.2
+  }
+ }
+}

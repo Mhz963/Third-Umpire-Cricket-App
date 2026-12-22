@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "preview",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--filter", "@uc/preview", "dev"],
+      "port": 5180
+    },
+    {
+      "name": "demo-build",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--filter", "@uc/preview", "exec", "vite", "preview", "--port", "5181", "--strictPort", "--host", "127.0.0.1"],
+      "port": 5181
+    }
+  ]
+}

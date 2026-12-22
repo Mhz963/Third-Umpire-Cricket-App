@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Third Umpire (demo): the web game in a full-screen WebView, offline. Built by tools/android/build_apk.sh.
+     (The package keeps the name it was first installed under, so this build installs over the earlier one.) -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.umpirescall.demo"
+    android:versionCode="3"
+    android:versionName="0.3.0-demo">
+
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34" />
+
+    <!-- the game buzzes on a decision -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Only so the WebView will load its (app-served) https pages: the app answers every request from the APK
+         itself, and anything addressed elsewhere gets a 404 (MainActivity.Files), so nothing goes online. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- WebGL 2 needs OpenGL ES 3 -->
+    <uses-feature android:glEsVersion="0x00030000" android:required="true" />
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:hardwareAccelerated="true"
+        android:allowBackup="false"
+        android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density|fontScale">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- hands the result card to the app it is shared with -->
+        <provider
+            android:name=".CardProvider"
+            android:authorities="com.umpirescall.demo.cards"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>

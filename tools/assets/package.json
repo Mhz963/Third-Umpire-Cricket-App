@@ -1,0 +1,16 @@
+{
+  "name": "@uc/asset-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "glTF post-processing: meshopt geometry compression and KTX2 (Basis) textures",
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@gltf-transform/cli": "^4.5.1",
+    "meshoptimizer": "^1.3.0",
+    "ktx2-encoder": "^0.6.0",
+    "sharp": "^0.35.6"
+  }
+}

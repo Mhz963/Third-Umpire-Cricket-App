@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Third Umpire: the look</title>
+  <!-- Dev only, not in the build: the app's screens in light and dark, side by side, with sample progress.
+       ?view=<name>&mode=light|dark shows one at the top left (for a screenshot); &h=<px> sets the screen's height.
+       Views: home settings credits career daily drills profile shop pause summary offer tip hud lower review. -->
+  <style>
+    body.looks { overflow: auto; background: #1a1c21; }
+    .looks #looks { display: flex; flex-wrap: wrap; gap: 28px; padding: 28px; align-items: flex-start; }
+    .looks.single #looks { padding: 0; }
+    .looks figure { margin: 0; }
+    .looks .screen { position: relative; inset: auto; width: 412px; height: 915px; border-radius: 0; overflow: hidden; }
+    /* a stand-in for the ground behind the game's chips and sheets: sky, stands, the outfield, the pitch */
+    .looks .backdrop { position: absolute; inset: 0;
+      background: linear-gradient(180deg, transparent 0 60%, rgba(0, 0, 0, 0.12) 100%),
+        linear-gradient(90deg, transparent 43%, #c9b58a 43% 57%, transparent 57%) 0 44% / 100% 56% no-repeat,
+        linear-gradient(180deg, #7fb6e6 0%, #b9d7ef 16%, #4a5868 16%, #2f3b49 36%, #3f8f45 36%, #2f7a37 100%); }
+    .looks figcaption { margin-top: 10px; font: 700 16px system-ui, sans-serif; color: #fff; text-align: center; }
+  </style>
+</head>
+<body class="looks">
+  <div id="looks"></div>
+  <script type="module" src="/src/phone/looks.ts"></script>
+</body>
+</html>

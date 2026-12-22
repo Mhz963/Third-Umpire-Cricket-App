@@ -1,0 +1,20 @@
+{
+ "fps": 30,
+ "clips": {
+  "stance": {
+   "loop": true
+  },
+  "idle": {
+   "loop": true
+  },
+  "out": {
+   "up": 0.62,
+   "down": 2.0
+  },
+  "wide": {
+   "out": 0.62,
+   "back": 2.0
+  }
+ },
+ "frame": "armature space: faces -Y"
+}

@@ -1,0 +1,33 @@
+{
+ "fps": 30,
+ "clips": {
+  "stance": {
+   "loop": true
+  },
+  "idle": {
+   "loop": true
+  },
+  "out": {
+   "up": 0.62,
+   "down": 2.0
+  },
+  "out_bent": {
+   "up": 0.62,
+   "down": 2.0
+  },
+  "wide": {
+   "out": 0.62,
+   "back": 2.0
+  },
+  "noball": {
+   "out": 0.62,
+   "back": 2.0
+  },
+  "notout": {
+   "shake": 0.15,
+   "stop": 1.35,
+   "duration": 1.9
+  }
+ },
+ "frame": "armature space: faces -Y"
+}

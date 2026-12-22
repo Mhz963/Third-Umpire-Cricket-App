@@ -1,0 +1,11 @@
+{
+  "name": "umpires-call",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Umpire's Call: offline cricket umpiring game (visuals step: players, stadium, web preview)",
+  "scripts": {
+    "dev": "pnpm --filter @uc/preview dev",
+    "build": "pnpm --filter @uc/preview build"
+  },
+  "packageManager": "pnpm@9.15.4"
+}

@@ -1,0 +1,8 @@
+Impact Sounds (1.0) by Kenney
+https://kenney.nl/assets/impact-sounds
+Licence: CC0 1.0 (see License.txt in this folder): free for commercial use, no credit required.
+Downloaded 2026-12-18 with the user's approval: kenney_impact-sounds.zip, 800,850 bytes, 130 OGG files.
+Used (cut by tools/blender/build_sounds.py): impactPunch_medium_000-004, impactPunch_heavy_001/003/004,
+impactPlank_medium_000/002/004.
+No longer used since 2026-12-18: the sounds the user picked by ear (art/src/audio/freesound/) replaced these.
+Kept as source only; nothing from this pack ships.

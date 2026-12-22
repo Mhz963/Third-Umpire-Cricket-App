@@ -1,0 +1,48 @@
+# The 22 CC0 recordings auditioned on 18 December 2026 (27 clips cut from them). The user picked five; only those
+# are kept here (<id>/preview.mp3, Freesound's preview MP3). The rest can be fetched again from their pages.
+# 21 December 2026: boos, cheers and stumps (the rows from 557189 on, 15 clips cut, codes BO1-5, CH0-4, ST1-5). The
+# user kept BO1, CH1 and ST1 (boo_0, cheer_0, stumps_0); only those recordings are kept here, and "wooden_rod_drop",
+# the stumps until then, went too. Later that day the user replaced ST1 with a recording they sent
+# (art/src/audio/user/), so ST1's recording went as well.
+in game	role	id	author	title	licence	page	preview
+-	bat	594342	GH0STY_XD	Cricket ball bouncing on a bat.wav	CC0	https://freesound.org/people/GH0STY_XD/sounds/594342/	https://cdn.freesound.org/previews/594/594342_12596088-hq.mp3
+edge_0 (the bat)	bat	162886	martinimeniscus	Bat Hit 9 FF095.aif	CC0	https://freesound.org/people/martinimeniscus/sounds/162886/	https://cdn.freesound.org/previews/162/162886_2320755-hq.mp3
+-	bat	457039	Breviceps	Hit a ball	CC0	https://freesound.org/people/Breviceps/sounds/457039/	https://cdn.freesound.org/previews/457/457039_9159316-hq.mp3
+-	bat	141249	OroborosNZ	Cricket (Sport)	CC0	https://freesound.org/people/OroborosNZ/sounds/141249/	https://cdn.freesound.org/previews/141/141249_2051721-hq.mp3
+pad_0	pad	619816	chonkdonk	hit - soft impact - ladle on padding.wav	CC0	https://freesound.org/people/chonkdonk/sounds/619816/	https://cdn.freesound.org/previews/619/619816_13093778-hq.mp3
+-	gloves	432502	keus92	Baseball Into Glove.aif	CC0	https://freesound.org/people/keus92/sounds/432502/	https://cdn.freesound.org/previews/432/432502_3972347-hq.mp3
+-	bails	595720	myfreesoundaccount1998	Drum Stick Fall.WAV	CC0	https://freesound.org/people/myfreesoundaccount1998/sounds/595720/	https://cdn.freesound.org/previews/595/595720_11178658-hq.mp3
+- (stumps_0 to 21 Dec 2026)	bails	774269	loganzsound	wooden_rod_drop	CC0	https://freesound.org/people/loganzsound/sounds/774269/	https://cdn.freesound.org/previews/774/774269_16682330-hq.mp3
+-	bails	326299	AyeJayCee	Falling Bamboo	CC0	https://freesound.org/people/AyeJayCee/sounds/326299/	https://cdn.freesound.org/previews/326/326299_2794435-hq.mp3
+-	bails	389679	Shamewap	Falling Sticks.wav	CC0	https://freesound.org/people/Shamewap/sounds/389679/	https://cdn.freesound.org/previews/389/389679_6861640-hq.mp3
+-	ooh	763867	ShangusBurger (Shane Vincent, GameSoundCon 2024)	CRWDReac_Crowd Gasping In Surprise, Quick 01	CC0	https://freesound.org/people/ShangusBurger/sounds/763867/	https://cdn.freesound.org/previews/763/763867_11744683-hq.mp3
+-	ooh	763869	ShangusBurger (Shane Vincent, GameSoundCon 2024)	CRWDReac_Crowd Gasping In Surprise, Quick 03	CC0	https://freesound.org/people/ShangusBurger/sounds/763869/	https://cdn.freesound.org/previews/763/763869_11744683-hq.mp3
+-	ooh	763875	ShangusBurger (Shane Vincent, GameSoundCon 2024)	CRWDReac_Crowd Gasping In Surprise, Voiced 01	CC0	https://freesound.org/people/ShangusBurger/sounds/763875/	https://cdn.freesound.org/previews/763/763875_11744683-hq.mp3
+-	ooh	763876	ShangusBurger (Shane Vincent, GameSoundCon 2024)	CRWDReac_Crowd Gasping In Surprise, Voiced 02	CC0	https://freesound.org/people/ShangusBurger/sounds/763876/	https://cdn.freesound.org/previews/763/763876_11744683-hq.mp3
+ooh_0	ooh	264499	noah0189	Crowd Ooohs and Ahhhs in Excitement	CC0	https://freesound.org/people/noah0189/sounds/264499/	https://cdn.freesound.org/previews/264/264499_3890365-hq.mp3
+-	ooh	264376	HowardV	small crowd gasp shock surprise	CC0	https://freesound.org/people/HowardV/sounds/264376/	https://cdn.freesound.org/previews/264/264376_1654262-hq.mp3
+-	groan	763881	ShangusBurger (Shane Vincent, GameSoundCon 2024)	CRWDReac_Excitement Build Up, Let Down	CC0	https://freesound.org/people/ShangusBurger/sounds/763881/	https://cdn.freesound.org/previews/763/763881_11744683-hq.mp3
+-	groan	763884	ShangusBurger (Shane Vincent, GameSoundCon 2024)	CRWDReac_Excitement Build Up, Let Down, Some Words	CC0	https://freesound.org/people/ShangusBurger/sounds/763884/	https://cdn.freesound.org/previews/763/763884_11744683-hq.mp3
+-	groan	763880	ShangusBurger (Shane Vincent, GameSoundCon 2024)	CRWDReac_Crowd Sigh In Disappointment	CC0	https://freesound.org/people/ShangusBurger/sounds/763880/	https://cdn.freesound.org/previews/763/763880_11744683-hq.mp3
+-	groan	763877	ShangusBurger (Shane Vincent, GameSoundCon 2024)	CRWDReac_Crowd Groan In Disagreement	CC0	https://freesound.org/people/ShangusBurger/sounds/763877/	https://cdn.freesound.org/previews/763/763877_11744683-hq.mp3
+-	groan	124996	phmiller42	aww.wav	CC0	https://freesound.org/people/phmiller42/sounds/124996/	https://cdn.freesound.org/previews/124/124996_687791-hq.mp3
+groan_0	groan	870631	CHallSmith	Group Groan 2	CC0	https://freesound.org/people/CHallSmith/sounds/870631/	https://cdn.freesound.org/previews/870/870631_18412227-hq.mp3
+-	boo	557189	Julien_Matthey	JM_AMB_INT_Crowd Sport 01 - Booing.wav	CC0	https://freesound.org/people/Julien_Matthey/sounds/557189/	https://cdn.freesound.org/previews/557/557189_1535323-hq.mp3
+-	boo	480744	craigsmith	R07-17-Up Close Boos.wav	CC0	https://freesound.org/people/craigsmith/sounds/480744/	https://cdn.freesound.org/previews/480/480744_2524442-hq.mp3
+-	boo	763807	ShangusBurger (Shane Vincent, GameSoundCon 2024)	CRWDAngr_Booing, Angry_ShaneVincent_GSC24_XY-AKG214-96k.wav	CC0	https://freesound.org/people/ShangusBurger/sounds/763807/	https://cdn.freesound.org/previews/763/763807_11744683-hq.mp3
+-	boo	778104	YannSauvin	Crowd boo	CC0	https://freesound.org/people/YannSauvin/sounds/778104/	https://cdn.freesound.org/previews/778/778104_6921828-hq.mp3
+-	boo	130328	donut-kiss	Angry Crowd	CC0	https://freesound.org/people/donut-kiss/sounds/130328/	https://cdn.freesound.org/previews/130/130328_2368837-hq.mp3
+-	cheer	629884	kyles	crowd large cheer arena stadium hockey game Montreal Canadiens Habs chant applause whistle.flac	CC0	https://freesound.org/people/kyles/sounds/629884/	https://cdn.freesound.org/previews/629/629884_612689-hq.mp3
+-	cheer	130568	benfree	RoaringCrowd.wav	CC0	https://freesound.org/people/benfree/sounds/130568/	https://cdn.freesound.org/previews/130/130568_2024417-hq.mp3
+-	cheer	486202	craigsmith	R07-01-Crowd Cheering at Sporting Event.wav	CC0	https://freesound.org/people/craigsmith/sounds/486202/	https://cdn.freesound.org/previews/486/486202_2524442-hq.mp3
+-	cheer	651646	Krizin	Crowd Cheer 5	CC0	https://freesound.org/people/Krizin/sounds/651646/	https://cdn.freesound.org/previews/651/651646_5315864-hq.mp3
+-	stumps	245922	sophiehall3535	Wooden blocks falling 2.wav	CC0	https://freesound.org/people/sophiehall3535/sounds/245922/	https://cdn.freesound.org/previews/245/245922_4361022-hq.mp3
+-	stumps	620026	mjl1551	Mallory_Lowe_003_jenga.wav	CC0	https://freesound.org/people/mjl1551/sounds/620026/	https://cdn.freesound.org/previews/620/620026_13725226-hq.mp3
+-	stumps	655626	Hankof	stick hitting stick 3.wav	CC0	https://freesound.org/people/Hankof/sounds/655626/	https://cdn.freesound.org/previews/655/655626_13805813-hq.mp3
+-	stumps	861533	RemyMarshal	Stick_Hit	CC0	https://freesound.org/people/RemyMarshal/sounds/861533/	https://cdn.freesound.org/previews/861/861533_19004169-hq.mp3
+-	stumps	383419	FancyGeronimo	Sticks Thrown To Floor v3	CC0	https://freesound.org/people/FancyGeronimo/sounds/383419/	https://cdn.freesound.org/previews/383/383419_4193158-hq.mp3
+- (ST1: stumps_0 until the user's own, 21 Dec 2026)	stumps	761886	SuperSoundEater	Wood sticks 4	CC0	https://freesound.org/people/SuperSoundEater/sounds/761886/	https://cdn.freesound.org/previews/761/761886_15324571-hq.mp3
+-	stumps	443629	checholio	28 Clavando Estaca.wav	CC0	https://freesound.org/people/checholio/sounds/443629/	https://cdn.freesound.org/previews/443/443629_9184212-hq.mp3
+-	cheer	113698	huubjeroen	goalloop.wav	CC0	https://freesound.org/people/huubjeroen/sounds/113698/	https://cdn.freesound.org/previews/113/113698_190760-hq.mp3
+cheer_0 (CH1)	cheer	463492	PARROT_	Golo.m4a	CC0	https://freesound.org/people/PARROT_/sounds/463492/	https://cdn.freesound.org/previews/463/463492_9684275-hq.mp3
+boo_0 (BO1)	boo	25270	freesound (Freesound team, La audiencia disponible session, 2006)	To_Be_Booed2_ses1.wav	CC0	https://freesound.org/people/freesound/sounds/25270/	https://cdn.freesound.org/previews/25/25270_173513-hq.mp3

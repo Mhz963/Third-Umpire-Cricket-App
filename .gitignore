@@ -1,0 +1,32 @@
+# Dependencies and build output (GitHub's build makes the APK from the sources)
+node_modules/
+dist/
+apps/android/build/
+.venv/
+__pycache__/
+*.pyc
+
+# Temporary files (the dev server's temp folder among them)
+tools/voice/tmp/
+*.log
+*.tmp
+
+# Raw third-party downloads and Blender's backup copies
+vendor/
+art/**/*.blend1
+
+# The voice model (Kokoro-82M, 354 MB: over GitHub's 100 MB file limit, and unused since the voice was removed).
+# Where it comes from: art/src/voice/SOURCE.md
+art/src/voice/kokoro/
+
+# Signing keys stay out of a public repo. GitHub's build takes the demo key from the DEMO_KEYSTORE_B64 secret.
+*.keystore
+*.jks
+
+# Reference pictures collected from elsewhere (broadcast frames, other games' renders): not ours to publish
+docs/reference/
+
+# Local settings
+.claude/settings.local.json
+.env
+.env.*
